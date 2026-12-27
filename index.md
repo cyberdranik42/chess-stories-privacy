@@ -4,7 +4,7 @@ English · Русский · Polski · Беларуская · Українсь�
 
 # Privacy Policy of the game “Chess Stories”
 
-Effective from December 26, 2026.
+Effective from December 27, 2026.
 
 ## In short
 
@@ -12,11 +12,11 @@ The game does not collect any data about you or share it with anyone. It has no 
 
 ## What is stored on the device
 
-The game remembers the stars for completed stories and the settings: sound, vibration and appearance. An unfinished game is kept while the system remembers the app. We do not see this data.
+The game remembers the stars for completed stories, the solved puzzles and the settings: sound, vibration and appearance. An unfinished game is kept while the system remembers the app. We do not see this data.
 
 ## Backup
 
-If Android backup is turned on on your device, the system may save the stars and settings to your Google account so that it can restore them on a new device. This is controlled by Android, not by the game. You can turn backup off in the device settings.
+If Android backup is turned on on your device, the system may save the stars, solved puzzles and settings to your Google account so that it can restore them on a new device. This is controlled by Android, not by the game. You can turn backup off in the device settings.
 
 ## Google Play
 
@@ -38,7 +38,7 @@ You can send questions to the developer’s address given on the game’s Google
 
 # Политика конфиденциальности игры «Шахматные истории»
 
-Действует с 26 декабря 2026 года.
+Действует с 27 декабря 2026 года.
 
 ## Коротко
 
@@ -46,11 +46,11 @@ You can send questions to the developer’s address given on the game’s Google
 
 ## Что хранится на устройстве
 
-Игра запоминает звёзды за пройденные истории и настройки: звук, вибрацию и оформление. Незаконченная партия хранится, пока система помнит игру. Мы этих данных не видим.
+Игра запоминает звёзды за пройденные истории, решённые задачи и настройки: звук, вибрацию и оформление. Незаконченная партия хранится, пока система помнит игру. Мы этих данных не видим.
 
 ## Резервная копия
 
-Если на устройстве включено резервное копирование Android, система может сохранить звёзды и настройки в вашем аккаунте Google, чтобы вернуть их на новом устройстве. Этим управляет Android, а не игра. Копирование можно отключить в настройках устройства.
+Если на устройстве включено резервное копирование Android, система может сохранить звёзды, решённые задачи и настройки в вашем аккаунте Google, чтобы вернуть их на новом устройстве. Этим управляет Android, а не игра. Копирование можно отключить в настройках устройства.
 
 ## Google Play
 
@@ -72,7 +72,7 @@ You can send questions to the developer’s address given on the game’s Google
 
 # Polityka prywatności gry „Szachowe historie”
 
-Obowiązuje od 26 grudnia 2026 r.
+Obowiązuje od 27 grudnia 2026 r.
 
 ## W skrócie
 
@@ -80,11 +80,11 @@ Gra nie zbiera danych o Tobie i nikomu ich nie przekazuje. Nie ma w niej reklam,
 
 ## Co jest przechowywane na urządzeniu
 
-Gra zapamiętuje gwiazdki za ukończone historie oraz ustawienia: dźwięk, wibracje i wygląd. Niedokończona partia jest przechowywana, dopóki system pamięta grę. Nie widzimy tych danych.
+Gra zapamiętuje gwiazdki za ukończone historie, rozwiązane zadania oraz ustawienia: dźwięk, wibracje i wygląd. Niedokończona partia jest przechowywana, dopóki system pamięta grę. Nie widzimy tych danych.
 
 ## Kopia zapasowa
 
-Jeśli na urządzeniu włączona jest kopia zapasowa Androida, system może zapisać gwiazdki i ustawienia na Twoim koncie Google, aby przywrócić je na nowym urządzeniu. Steruje tym Android, a nie gra. Kopię zapasową można wyłączyć w ustawieniach urządzenia.
+Jeśli na urządzeniu włączona jest kopia zapasowa Androida, system może zapisać gwiazdki, rozwiązane zadania i ustawienia na Twoim koncie Google, aby przywrócić je na nowym urządzeniu. Steruje tym Android, a nie gra. Kopię zapasową można wyłączyć w ustawieniach urządzenia.
 
 ## Google Play
 
@@ -106,7 +106,7 @@ Pytania można kierować na adres dewelopera podany na stronie gry w Google Play
 
 # Палітыка прыватнасці гульні «Шахматныя гісторыі»
 
-Дзейнічае з 26 снежня 2026 года.
+Дзейнічае з 27 снежня 2026 года.
 
 ## Коратка
 
@@ -114,11 +114,11 @@ Pytania można kierować na adres dewelopera podany na stronie gry w Google Play
 
 ## Што захоўваецца на прыладзе
 
-Гульня запамінае зоркі за пройдзеныя гісторыі і налады: гук, вібрацыю і афармленне. Няскончаная партыя захоўваецца, пакуль сістэма памятае гульню. Мы гэтых даных не бачым.
+Гульня запамінае зоркі за пройдзеныя гісторыі, вырашаныя задачы і налады: гук, вібрацыю і афармленне. Няскончаная партыя захоўваецца, пакуль сістэма памятае гульню. Мы гэтых даных не бачым.
 
 ## Рэзервовая копія
 
-Калі на прыладзе ўключана рэзервовае капіраванне Android, сістэма можа захаваць зоркі і налады ў вашым уліковым запісе Google, каб вярнуць іх на новай прыладзе. Гэтым кіруе Android, а не гульня. Капіраванне можна адключыць у наладах прылады.
+Калі на прыладзе ўключана рэзервовае капіраванне Android, сістэма можа захаваць зоркі, вырашаныя задачы і налады ў вашым уліковым запісе Google, каб вярнуць іх на новай прыладзе. Гэтым кіруе Android, а не гульня. Капіраванне можна адключыць у наладах прылады.
 
 ## Google Play
 
@@ -140,7 +140,7 @@ Pytania można kierować na adres dewelopera podany na stronie gry w Google Play
 
 # Політика конфіденційності гри «Шахові історії»
 
-Діє з 26 грудня 2026 року.
+Діє з 27 грудня 2026 року.
 
 ## Коротко
 
@@ -148,11 +148,11 @@ Pytania można kierować na adres dewelopera podany na stronie gry w Google Play
 
 ## Що зберігається на пристрої
 
-Гра запам’ятовує зірки за пройдені історії та налаштування: звук, вібрацію й оформлення. Незакінчена партія зберігається, поки система пам’ятає гру. Ми цих даних не бачимо.
+Гра запам’ятовує зірки за пройдені історії, розв’язані задачі та налаштування: звук, вібрацію й оформлення. Незакінчена партія зберігається, поки система пам’ятає гру. Ми цих даних не бачимо.
 
 ## Резервна копія
 
-Якщо на пристрої ввімкнено резервне копіювання Android, система може зберегти зірки й налаштування у вашому обліковому записі Google, щоб повернути їх на новому пристрої. Цим керує Android, а не гра. Копіювання можна вимкнути в налаштуваннях пристрою.
+Якщо на пристрої ввімкнено резервне копіювання Android, система може зберегти зірки, розв’язані задачі й налаштування у вашому обліковому записі Google, щоб повернути їх на новому пристрої. Цим керує Android, а не гра. Копіювання можна вимкнути в налаштуваннях пристрою.
 
 ## Google Play
 
